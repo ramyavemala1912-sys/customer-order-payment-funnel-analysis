@@ -1,5 +1,5 @@
-Customer Order & Payment Funnel Analysis
- B2C E-commerce Analytics | MySQL · Power BI
+# Customer Order & Payment Funnel Analysis
+### B2C E-commerce Analytics | MySQL · Power BI
 
 Project Overview: 
 
@@ -9,7 +9,7 @@ The insights from this analysis are delivered through an automated Power BI dash
 
 ---
 
-. Business Problem
+## Business Problem
 
 The business head raised concerns about revenue leakage due to payment failures and wanted answers to:
 
